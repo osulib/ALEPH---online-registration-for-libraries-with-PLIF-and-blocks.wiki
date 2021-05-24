@@ -90,7 +90,8 @@ OPAC template **patron-notice** (alert after logging in].  If you use global blo
 4.	Check global blocks – finished study or job
 5.	Check global blocks – block “not registrated”
 6.	Check plif-modification settings (“Chráněná pole“ in Czech)
-7.	Modify patron record (plif xml]: delete block of “non-registrated”, add (registration) expiry date
+If all OK the process registration:
+7.	Modify patron record (plif xml): delete block of “non-registered”, and add registration date
 8.	upload updated borrower record (x-server, update-bor)
 9.	write circulation log = z309 (sql)
 10.	write text log
