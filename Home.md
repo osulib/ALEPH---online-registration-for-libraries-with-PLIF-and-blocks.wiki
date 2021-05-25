@@ -82,6 +82,8 @@ In standard view add
 
 OPAC template **patron-notice** (alert after logging in].  If you use global blocks for not-registered and finished study/job only, and the finished users cannot log in, you can simply add/modify the text for showing block to info about registration, as it is in the example in Codes. (this html block is shown/hidden using style.display and Aleph placeholder $2000). Otherwise, you probably must modify the view according to displayed texts of blocks.
 
+**.../ADMlib/tab/tab/tab_circ_log.{lng}** - add new event number and description for online reg. according to new event set in registration.cgi script.
+
 
 ## Workflow of the **registration.cgi** script
 1.	get all patron logins from x-server api (op=bor-info, response used also in checks below)
